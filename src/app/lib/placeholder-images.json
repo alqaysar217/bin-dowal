@@ -1,0 +1,29 @@
+
+{
+  "placeholderImages": [
+    {
+      "id": "logo",
+      "description": "Bank Talabat Logo",
+      "imageUrl": "/public/logo.png",
+      "imageHint": "bank logo"
+    },
+    {
+      "id": "sandwich",
+      "description": "Delicious Sandwich",
+      "imageUrl": "/public/logo.png",
+      "imageHint": "sandwich food"
+    },
+    {
+      "id": "drink",
+      "description": "Cold Lemon Juice",
+      "imageUrl": "/public/logo.png",
+      "imageHint": "lemon juice"
+    },
+    {
+      "id": "login-hero",
+      "description": "Banking Security Infographic",
+      "imageUrl": "https://picsum.photos/seed/banksecure/600/400",
+      "imageHint": "bank security"
+    }
+  ]
+}
